@@ -1,0 +1,501 @@
+Product ID,Product Name,Category,Subcategory,Brand,Unit Cost (INR),Unit Price (INR),Supplier ID,Product Sensitivity,Shelf Life Days,Active
+PR0001,Staples Product 001,Grocery,Staples,FreshKart,1755.35,2353.72,SUP008,Low,90,True
+PR0002,Packaged Foods Product 002,Grocery,Packaged Foods,FreshKart,1023.36,1292.77,SUP012,Low,0,True
+PR0003,Beverages Product 003,Grocery,Beverages,ValuePlus,655.56,830.31,SUP006,Medium,0,True
+PR0004,Snacks Product 004,Grocery,Snacks,Aarav,467.05,618.18,SUP017,Low,0,True
+PR0005,Dairy Product 005,Grocery,Dairy,Mitra,171.09,231.69,SUP012,Low,730,True
+PR0006,Staples Product 006,Grocery,Staples,Nexa,229.32,310.99,SUP023,Low,0,True
+PR0007,Packaged Foods Product 007,Grocery,Packaged Foods,Zenvia,212.42,249.54,SUP013,Medium,365,True
+PR0008,Beverages Product 008,Grocery,Beverages,Mitra,246.76,321.6,SUP049,Low,0,True
+PR0009,Snacks Product 009,Grocery,Snacks,Nexa,1143.31,1621.35,SUP029,Medium,180,True
+PR0010,Dairy Product 010,Grocery,Dairy,FreshKart,807.0,1117.58,SUP017,Medium,180,True
+PR0011,Staples Product 011,Grocery,Staples,Zenvia,1349.81,1707.89,SUP033,Medium,730,True
+PR0012,Packaged Foods Product 012,Grocery,Packaged Foods,FreshKart,1471.87,1659.09,SUP047,Low,0,True
+PR0013,Beverages Product 013,Grocery,Beverages,ValuePlus,307.46,353.54,SUP026,Low,365,True
+PR0014,Snacks Product 014,Grocery,Snacks,FreshKart,1141.36,1537.13,SUP029,High,0,True
+PR0015,Dairy Product 015,Grocery,Dairy,Mitra,1227.17,1673.27,SUP024,High,0,True
+PR0016,Staples Product 016,Grocery,Staples,Zenvia,138.55,160.86,SUP006,Low,90,True
+PR0017,Packaged Foods Product 017,Grocery,Packaged Foods,Nexa,1452.48,1679.66,SUP059,High,0,True
+PR0018,Beverages Product 018,Grocery,Beverages,Aarav,1577.86,1933.88,SUP057,Low,365,True
+PR0019,Snacks Product 019,Grocery,Snacks,Nexa,169.01,236.96,SUP028,Medium,730,True
+PR0020,Dairy Product 020,Grocery,Dairy,Mitra,1753.7,2040.95,SUP026,Low,365,True
+PR0021,Staples Product 021,Grocery,Staples,PureHome,585.26,727.81,SUP007,Low,180,True
+PR0022,Packaged Foods Product 022,Grocery,Packaged Foods,PureHome,726.66,1017.38,SUP058,Medium,30,True
+PR0023,Beverages Product 023,Grocery,Beverages,Mitra,990.53,1287.38,SUP005,Low,0,True
+PR0024,Snacks Product 024,Grocery,Snacks,UrbanLeaf,306.04,373.77,SUP054,Low,730,True
+PR0025,Dairy Product 025,Grocery,Dairy,PureHome,694.24,911.33,SUP039,Low,730,True
+PR0026,Staples Product 026,Grocery,Staples,Mitra,1199.93,1424.22,SUP002,Low,0,True
+PR0027,Packaged Foods Product 027,Grocery,Packaged Foods,UrbanLeaf,398.05,515.49,SUP026,Medium,365,True
+PR0028,Beverages Product 028,Grocery,Beverages,Nova,1009.61,1392.86,SUP002,High,0,True
+PR0029,Snacks Product 029,Grocery,Snacks,UrbanLeaf,236.11,317.39,SUP057,Medium,180,True
+PR0030,Dairy Product 030,Grocery,Dairy,FreshKart,890.53,1180.89,SUP019,Medium,730,True
+PR0031,Staples Product 031,Grocery,Staples,UrbanLeaf,92.78,123.28,SUP026,Low,0,True
+PR0032,Packaged Foods Product 032,Grocery,Packaged Foods,PureHome,161.46,229.05,SUP055,Medium,365,True
+PR0033,Beverages Product 033,Grocery,Beverages,Zenvia,151.88,191.66,SUP033,High,365,True
+PR0034,Snacks Product 034,Grocery,Snacks,ValuePlus,1105.51,1541.25,SUP047,Medium,90,True
+PR0035,Dairy Product 035,Grocery,Dairy,Zenvia,1214.86,1717.67,SUP052,Low,0,True
+PR0036,Staples Product 036,Grocery,Staples,UrbanLeaf,1069.53,1362.06,SUP035,Low,365,True
+PR0037,Packaged Foods Product 037,Grocery,Packaged Foods,Nexa,1127.77,1387.01,SUP001,Medium,0,True
+PR0038,Beverages Product 038,Grocery,Beverages,Zenvia,422.24,491.05,SUP019,High,0,True
+PR0039,Snacks Product 039,Grocery,Snacks,ValuePlus,1659.22,2292.35,SUP055,Low,180,True
+PR0040,Dairy Product 040,Grocery,Dairy,FreshKart,576.49,656.54,SUP016,High,0,True
+PR0041,Staples Product 041,Grocery,Staples,ValuePlus,1647.85,2306.1,SUP055,Medium,90,True
+PR0042,Packaged Foods Product 042,Grocery,Packaged Foods,Zenvia,157.72,192.39,SUP043,Medium,0,True
+PR0043,Beverages Product 043,Grocery,Beverages,DailyRoots,1342.96,1601.44,SUP040,High,730,True
+PR0044,Snacks Product 044,Grocery,Snacks,Zenvia,1338.12,1555.0,SUP023,Low,0,True
+PR0045,Dairy Product 045,Grocery,Dairy,FreshKart,977.44,1325.98,SUP047,Medium,0,True
+PR0046,Staples Product 046,Grocery,Staples,DailyRoots,891.44,1119.27,SUP008,Low,730,True
+PR0047,Packaged Foods Product 047,Grocery,Packaged Foods,Mitra,1125.24,1438.65,SUP032,Low,730,True
+PR0048,Beverages Product 048,Grocery,Beverages,DailyRoots,823.29,1123.89,SUP034,Low,0,True
+PR0049,Snacks Product 049,Grocery,Snacks,DailyRoots,639.12,739.16,SUP008,Low,365,True
+PR0050,Dairy Product 050,Grocery,Dairy,UrbanLeaf,1444.87,2016.6,SUP060,High,365,True
+PR0051,Staples Product 051,Grocery,Staples,Aarav,1773.73,2207.29,SUP001,Medium,730,True
+PR0052,Packaged Foods Product 052,Grocery,Packaged Foods,UrbanLeaf,1556.11,1791.36,SUP023,Low,0,True
+PR0053,Beverages Product 053,Grocery,Beverages,UrbanLeaf,64.91,82.79,SUP005,Medium,0,True
+PR0054,Snacks Product 054,Grocery,Snacks,Aarav,1639.6,1920.79,SUP037,Low,0,True
+PR0055,Dairy Product 055,Grocery,Dairy,Nova,965.89,1091.34,SUP005,Low,730,True
+PR0056,Staples Product 056,Grocery,Staples,ValuePlus,665.15,843.39,SUP033,Medium,365,True
+PR0057,Packaged Foods Product 057,Grocery,Packaged Foods,Aarav,927.43,1047.95,SUP057,Medium,730,True
+PR0058,Beverages Product 058,Grocery,Beverages,FreshKart,1751.88,2342.46,SUP041,High,90,True
+PR0059,Snacks Product 059,Grocery,Snacks,DailyRoots,197.52,276.93,SUP005,High,0,True
+PR0060,Dairy Product 060,Grocery,Dairy,DailyRoots,491.39,607.61,SUP025,Medium,730,True
+PR0061,Staples Product 061,Grocery,Staples,Zenvia,556.7,690.69,SUP011,Medium,730,True
+PR0062,Packaged Foods Product 062,Grocery,Packaged Foods,UrbanLeaf,752.97,965.35,SUP050,Medium,0,True
+PR0063,Beverages Product 063,Grocery,Beverages,Nova,804.87,924.23,SUP005,Low,365,True
+PR0064,Snacks Product 064,Grocery,Snacks,FreshKart,1439.74,1960.94,SUP018,Low,180,True
+PR0065,Dairy Product 065,Grocery,Dairy,Mitra,1145.96,1417.05,SUP005,Low,0,True
+PR0066,Staples Product 066,Grocery,Staples,Nova,1504.96,1718.62,SUP058,Low,90,True
+PR0067,Packaged Foods Product 067,Grocery,Packaged Foods,Nexa,187.04,231.54,SUP041,High,0,True
+PR0068,Beverages Product 068,Grocery,Beverages,Aarav,1461.97,1859.58,SUP017,Medium,90,True
+PR0069,Snacks Product 069,Grocery,Snacks,Mitra,319.66,359.74,SUP001,High,180,True
+PR0070,Dairy Product 070,Grocery,Dairy,Nova,282.35,351.56,SUP026,Low,180,True
+PR0071,Staples Product 071,Grocery,Staples,Nova,583.74,814.2,SUP011,Low,30,True
+PR0072,Packaged Foods Product 072,Grocery,Packaged Foods,PureHome,990.82,1116.15,SUP057,High,0,True
+PR0073,Beverages Product 073,Grocery,Beverages,DailyRoots,161.49,221.35,SUP004,Low,0,True
+PR0074,Snacks Product 074,Grocery,Snacks,Zenvia,1066.47,1279.44,SUP047,Low,0,True
+PR0075,Dairy Product 075,Grocery,Dairy,Nexa,629.49,870.65,SUP053,Medium,730,True
+PR0076,Staples Product 076,Grocery,Staples,UrbanLeaf,1124.98,1279.79,SUP027,High,180,True
+PR0077,Packaged Foods Product 077,Grocery,Packaged Foods,Nova,957.74,1102.44,SUP058,High,180,True
+PR0078,Beverages Product 078,Grocery,Beverages,Zenvia,511.34,694.07,SUP023,Low,365,True
+PR0079,Snacks Product 079,Grocery,Snacks,Nexa,1398.53,1571.68,SUP006,Low,0,True
+PR0080,Dairy Product 080,Grocery,Dairy,FreshKart,621.74,882.51,SUP009,Medium,0,True
+PR0081,Staples Product 081,Grocery,Staples,ValuePlus,1775.24,2152.01,SUP049,Low,30,True
+PR0082,Packaged Foods Product 082,Grocery,Packaged Foods,FreshKart,1180.39,1485.63,SUP016,Low,180,True
+PR0083,Beverages Product 083,Grocery,Beverages,UrbanLeaf,1291.28,1529.43,SUP027,Medium,180,True
+PR0084,Snacks Product 084,Grocery,Snacks,DailyRoots,653.26,857.66,SUP059,Low,365,True
+PR0085,Dairy Product 085,Grocery,Dairy,ValuePlus,732.9,844.29,SUP060,Low,0,True
+PR0086,Staples Product 086,Grocery,Staples,UrbanLeaf,737.8,878.01,SUP058,Low,90,True
+PR0087,Packaged Foods Product 087,Grocery,Packaged Foods,Aarav,1527.64,1783.44,SUP021,Medium,0,True
+PR0088,Beverages Product 088,Grocery,Beverages,Zenvia,984.75,1114.72,SUP040,Low,90,True
+PR0089,Snacks Product 089,Grocery,Snacks,Nova,533.23,701.03,SUP038,High,365,True
+PR0090,Dairy Product 090,Grocery,Dairy,Nova,679.76,936.78,SUP004,High,30,True
+PR0091,Staples Product 091,Grocery,Staples,PureHome,1690.5,2363.32,SUP041,Low,0,True
+PR0092,Packaged Foods Product 092,Grocery,Packaged Foods,Nexa,1334.21,1629.37,SUP053,High,90,True
+PR0093,Beverages Product 093,Grocery,Beverages,DailyRoots,1634.71,1905.7,SUP002,Medium,0,True
+PR0094,Snacks Product 094,Grocery,Snacks,Nova,1718.45,2242.1,SUP042,Low,730,True
+PR0095,Dairy Product 095,Grocery,Dairy,PureHome,764.06,926.54,SUP046,Low,365,True
+PR0096,Staples Product 096,Grocery,Staples,ValuePlus,1385.59,1952.13,SUP028,Low,0,True
+PR0097,Packaged Foods Product 097,Grocery,Packaged Foods,Aarav,1072.74,1469.62,SUP039,High,90,True
+PR0098,Beverages Product 098,Grocery,Beverages,Zenvia,1010.4,1275.24,SUP009,Medium,0,True
+PR0099,Snacks Product 099,Grocery,Snacks,ValuePlus,1306.46,1679.3,SUP027,Low,180,True
+PR0100,Dairy Product 100,Grocery,Dairy,Aarav,1493.92,1845.21,SUP034,Low,90,True
+PR0101,Staples Product 101,Grocery,Staples,Aarav,370.23,443.04,SUP049,Low,730,True
+PR0102,Packaged Foods Product 102,Grocery,Packaged Foods,DailyRoots,681.6,831.12,SUP035,Low,90,True
+PR0103,Beverages Product 103,Grocery,Beverages,ValuePlus,767.7,1058.8,SUP025,High,365,True
+PR0104,Snacks Product 104,Grocery,Snacks,Nexa,1157.44,1602.17,SUP030,High,90,True
+PR0105,Dairy Product 105,Grocery,Dairy,FreshKart,501.0,660.73,SUP006,Low,0,True
+PR0106,Staples Product 106,Grocery,Staples,Mitra,711.97,921.26,SUP023,Medium,730,True
+PR0107,Packaged Foods Product 107,Grocery,Packaged Foods,Nova,620.26,782.08,SUP059,Medium,180,True
+PR0108,Beverages Product 108,Grocery,Beverages,FreshKart,1658.27,1865.34,SUP004,Low,180,True
+PR0109,Snacks Product 109,Grocery,Snacks,Aarav,1263.28,1678.62,SUP033,Medium,0,True
+PR0110,Dairy Product 110,Grocery,Dairy,Aarav,943.02,1182.35,SUP060,Low,0,True
+PR0111,Staples Product 111,Grocery,Staples,Nexa,1154.56,1378.35,SUP049,Medium,0,True
+PR0112,Packaged Foods Product 112,Grocery,Packaged Foods,DailyRoots,1745.6,2110.48,SUP019,Low,365,True
+PR0113,Beverages Product 113,Grocery,Beverages,Mitra,705.39,804.19,SUP014,Medium,30,True
+PR0114,Snacks Product 114,Grocery,Snacks,Nova,1273.22,1434.4,SUP004,Low,180,True
+PR0115,Dairy Product 115,Grocery,Dairy,ValuePlus,799.88,950.44,SUP043,Medium,0,True
+PR0116,Staples Product 116,Grocery,Staples,Aarav,1616.8,1968.25,SUP015,High,365,True
+PR0117,Packaged Foods Product 117,Grocery,Packaged Foods,FreshKart,486.73,688.5,SUP018,Low,0,True
+PR0118,Beverages Product 118,Grocery,Beverages,UrbanLeaf,276.85,386.49,SUP014,Low,180,True
+PR0119,Snacks Product 119,Grocery,Snacks,Nova,1732.36,2256.39,SUP031,Medium,180,True
+PR0120,Dairy Product 120,Grocery,Dairy,Aarav,1627.49,1941.92,SUP028,Low,365,True
+PR0121,Staples Product 121,Grocery,Staples,UrbanLeaf,1070.87,1298.54,SUP010,Low,365,True
+PR0122,Packaged Foods Product 122,Grocery,Packaged Foods,FreshKart,413.55,530.4,SUP002,Low,90,True
+PR0123,Beverages Product 123,Grocery,Beverages,Zenvia,1531.76,1822.67,SUP056,Low,180,True
+PR0124,Snacks Product 124,Grocery,Snacks,Nova,1633.75,2122.64,SUP051,Medium,0,True
+PR0125,Dairy Product 125,Grocery,Dairy,DailyRoots,738.79,1035.1,SUP039,High,365,True
+PR0126,Skin Care Product 126,Personal Care,Skin Care,Nova,191.93,254.02,SUP059,Medium,0,True
+PR0127,Oral Care Product 127,Personal Care,Oral Care,Nova,32.43,37.06,SUP034,Medium,90,True
+PR0128,Bath & Body Product 128,Personal Care,Bath & Body,Nova,292.85,345.01,SUP059,Medium,0,True
+PR0129,Hair Care Product 129,Personal Care,Hair Care,Mitra,1241.14,1593.22,SUP043,Low,30,True
+PR0130,Skin Care Product 130,Personal Care,Skin Care,Aarav,1746.74,2088.75,SUP034,High,30,True
+PR0131,Oral Care Product 131,Personal Care,Oral Care,Nova,1531.99,1914.85,SUP009,Low,30,True
+PR0132,Bath & Body Product 132,Personal Care,Bath & Body,Aarav,1713.6,1935.46,SUP009,Low,0,True
+PR0133,Hair Care Product 133,Personal Care,Hair Care,Mitra,1306.56,1549.74,SUP034,High,90,True
+PR0134,Skin Care Product 134,Personal Care,Skin Care,Nexa,1535.25,1827.46,SUP034,Low,0,True
+PR0135,Oral Care Product 135,Personal Care,Oral Care,DailyRoots,906.13,1282.2,SUP033,Medium,730,True
+PR0136,Bath & Body Product 136,Personal Care,Bath & Body,Zenvia,1101.52,1537.47,SUP047,Medium,90,True
+PR0137,Hair Care Product 137,Personal Care,Hair Care,PureHome,247.57,333.89,SUP045,Medium,90,True
+PR0138,Skin Care Product 138,Personal Care,Skin Care,Aarav,305.76,398.91,SUP028,Low,0,True
+PR0139,Oral Care Product 139,Personal Care,Oral Care,Nexa,1741.14,1970.28,SUP021,Low,90,True
+PR0140,Bath & Body Product 140,Personal Care,Bath & Body,PureHome,1700.16,2288.56,SUP034,Medium,180,True
+PR0141,Hair Care Product 141,Personal Care,Hair Care,PureHome,865.69,1182.54,SUP027,Low,365,True
+PR0142,Skin Care Product 142,Personal Care,Skin Care,Nova,1053.56,1308.97,SUP001,High,0,True
+PR0143,Oral Care Product 143,Personal Care,Oral Care,Zenvia,1504.55,2007.2,SUP023,High,0,True
+PR0144,Bath & Body Product 144,Personal Care,Bath & Body,Nexa,589.06,763.39,SUP051,Low,0,True
+PR0145,Hair Care Product 145,Personal Care,Hair Care,Nexa,709.98,855.24,SUP024,Medium,0,True
+PR0146,Skin Care Product 146,Personal Care,Skin Care,PureHome,749.46,944.08,SUP059,Low,0,True
+PR0147,Oral Care Product 147,Personal Care,Oral Care,DailyRoots,1712.45,1967.6,SUP002,Low,90,True
+PR0148,Bath & Body Product 148,Personal Care,Bath & Body,Zenvia,148.68,182.7,SUP047,High,730,True
+PR0149,Hair Care Product 149,Personal Care,Hair Care,Nexa,1259.83,1701.45,SUP045,Medium,90,True
+PR0150,Skin Care Product 150,Personal Care,Skin Care,Mitra,1055.96,1309.04,SUP048,High,365,True
+PR0151,Oral Care Product 151,Personal Care,Oral Care,FreshKart,1204.02,1438.47,SUP040,Medium,0,True
+PR0152,Bath & Body Product 152,Personal Care,Bath & Body,DailyRoots,782.39,1043.32,SUP039,Low,30,True
+PR0153,Hair Care Product 153,Personal Care,Hair Care,Nexa,908.35,1242.15,SUP022,High,365,True
+PR0154,Skin Care Product 154,Personal Care,Skin Care,UrbanLeaf,287.09,333.32,SUP004,Medium,180,True
+PR0155,Oral Care Product 155,Personal Care,Oral Care,Aarav,1419.39,2012.8,SUP024,Low,90,True
+PR0156,Bath & Body Product 156,Personal Care,Bath & Body,Nexa,1776.95,2501.36,SUP024,Low,30,True
+PR0157,Hair Care Product 157,Personal Care,Hair Care,ValuePlus,913.92,1282.39,SUP044,High,0,True
+PR0158,Skin Care Product 158,Personal Care,Skin Care,Aarav,861.41,1110.92,SUP002,High,0,True
+PR0159,Oral Care Product 159,Personal Care,Oral Care,PureHome,1228.36,1457.46,SUP007,Medium,90,True
+PR0160,Bath & Body Product 160,Personal Care,Bath & Body,FreshKart,682.88,865.0,SUP042,Medium,0,True
+PR0161,Hair Care Product 161,Personal Care,Hair Care,ValuePlus,125.23,166.36,SUP043,Medium,365,True
+PR0162,Skin Care Product 162,Personal Care,Skin Care,FreshKart,1391.14,1900.33,SUP015,Medium,0,True
+PR0163,Oral Care Product 163,Personal Care,Oral Care,PureHome,358.71,448.58,SUP030,Medium,0,True
+PR0164,Bath & Body Product 164,Personal Care,Bath & Body,ValuePlus,1591.32,2081.1,SUP033,High,90,True
+PR0165,Hair Care Product 165,Personal Care,Hair Care,PureHome,1413.08,1687.18,SUP015,Low,0,True
+PR0166,Skin Care Product 166,Personal Care,Skin Care,PureHome,1473.02,1747.75,SUP021,Low,30,True
+PR0167,Oral Care Product 167,Personal Care,Oral Care,Nova,146.81,173.04,SUP013,High,0,True
+PR0168,Bath & Body Product 168,Personal Care,Bath & Body,UrbanLeaf,375.09,489.73,SUP025,Low,30,True
+PR0169,Hair Care Product 169,Personal Care,Hair Care,Aarav,153.76,208.98,SUP011,Low,180,True
+PR0170,Skin Care Product 170,Personal Care,Skin Care,Nexa,639.45,735.41,SUP055,Medium,730,True
+PR0171,Oral Care Product 171,Personal Care,Oral Care,Mitra,1241.54,1714.97,SUP057,Low,0,True
+PR0172,Bath & Body Product 172,Personal Care,Bath & Body,Nexa,369.71,516.43,SUP044,High,90,True
+PR0173,Hair Care Product 173,Personal Care,Hair Care,FreshKart,503.96,583.43,SUP052,Medium,0,True
+PR0174,Skin Care Product 174,Personal Care,Skin Care,FreshKart,1785.98,2123.0,SUP001,Low,365,True
+PR0175,Oral Care Product 175,Personal Care,Oral Care,FreshKart,152.46,212.41,SUP031,Low,0,True
+PR0176,Bath & Body Product 176,Personal Care,Bath & Body,FreshKart,250.32,308.79,SUP045,High,730,True
+PR0177,Hair Care Product 177,Personal Care,Hair Care,ValuePlus,324.08,446.62,SUP027,High,730,True
+PR0178,Skin Care Product 178,Personal Care,Skin Care,Nova,843.4,1174.28,SUP018,Medium,0,True
+PR0179,Oral Care Product 179,Personal Care,Oral Care,FreshKart,1075.79,1368.88,SUP022,High,365,True
+PR0180,Bath & Body Product 180,Personal Care,Bath & Body,Nova,26.42,34.78,SUP024,Low,0,True
+PR0181,Hair Care Product 181,Personal Care,Hair Care,ValuePlus,816.49,1099.74,SUP040,Low,365,True
+PR0182,Skin Care Product 182,Personal Care,Skin Care,Nova,1011.63,1359.5,SUP055,Medium,730,True
+PR0183,Oral Care Product 183,Personal Care,Oral Care,Nexa,690.97,967.17,SUP009,Low,0,True
+PR0184,Bath & Body Product 184,Personal Care,Bath & Body,DailyRoots,1093.56,1466.5,SUP045,High,180,True
+PR0185,Hair Care Product 185,Personal Care,Hair Care,DailyRoots,668.15,868.61,SUP059,Low,365,True
+PR0186,Skin Care Product 186,Personal Care,Skin Care,Nova,1656.32,1926.37,SUP039,Low,90,True
+PR0187,Oral Care Product 187,Personal Care,Oral Care,Zenvia,1423.65,1820.88,SUP022,Low,730,True
+PR0188,Bath & Body Product 188,Personal Care,Bath & Body,PureHome,1785.2,2425.19,SUP034,High,365,True
+PR0189,Hair Care Product 189,Personal Care,Hair Care,Mitra,1571.9,1875.95,SUP015,Medium,365,True
+PR0190,Skin Care Product 190,Personal Care,Skin Care,Nova,1343.07,1878.57,SUP054,High,730,True
+PR0191,Oral Care Product 191,Personal Care,Oral Care,UrbanLeaf,1151.43,1435.46,SUP017,Low,365,True
+PR0192,Bath & Body Product 192,Personal Care,Bath & Body,Aarav,1075.75,1245.58,SUP028,Medium,365,True
+PR0193,Hair Care Product 193,Personal Care,Hair Care,Nexa,1697.35,2145.7,SUP025,Low,730,True
+PR0194,Skin Care Product 194,Personal Care,Skin Care,FreshKart,701.28,994.77,SUP034,High,90,True
+PR0195,Oral Care Product 195,Personal Care,Oral Care,Mitra,1409.52,1675.33,SUP056,Low,365,True
+PR0196,Bath & Body Product 196,Personal Care,Bath & Body,Zenvia,543.49,663.03,SUP049,High,0,True
+PR0197,Hair Care Product 197,Personal Care,Hair Care,UrbanLeaf,1203.21,1571.5,SUP054,High,0,True
+PR0198,Skin Care Product 198,Personal Care,Skin Care,PureHome,1727.96,1996.24,SUP002,Low,730,True
+PR0199,Oral Care Product 199,Personal Care,Oral Care,Nova,663.05,882.54,SUP013,Low,365,True
+PR0200,Bath & Body Product 200,Personal Care,Bath & Body,UrbanLeaf,1023.66,1333.1,SUP059,Low,730,True
+PR0201,Hair Care Product 201,Personal Care,Hair Care,Zenvia,1549.9,2144.35,SUP011,Low,30,True
+PR0202,Skin Care Product 202,Personal Care,Skin Care,Mitra,220.55,276.32,SUP043,Low,90,True
+PR0203,Oral Care Product 203,Personal Care,Oral Care,Mitra,954.22,1197.09,SUP045,Low,730,True
+PR0204,Bath & Body Product 204,Personal Care,Bath & Body,Nova,1434.23,1995.4,SUP025,Medium,365,True
+PR0205,Hair Care Product 205,Personal Care,Hair Care,Mitra,1048.04,1384.19,SUP006,High,0,True
+PR0206,Skin Care Product 206,Personal Care,Skin Care,PureHome,1420.82,1632.33,SUP023,Low,180,True
+PR0207,Oral Care Product 207,Personal Care,Oral Care,Nova,798.41,965.41,SUP012,High,730,True
+PR0208,Bath & Body Product 208,Personal Care,Bath & Body,Aarav,1203.66,1467.4,SUP002,Medium,0,True
+PR0209,Hair Care Product 209,Personal Care,Hair Care,ValuePlus,601.57,794.53,SUP031,Low,0,True
+PR0210,Skin Care Product 210,Personal Care,Skin Care,DailyRoots,1570.89,1921.22,SUP052,Low,730,True
+PR0211,Oral Care Product 211,Personal Care,Oral Care,ValuePlus,500.56,680.28,SUP039,Medium,365,True
+PR0212,Bath & Body Product 212,Personal Care,Bath & Body,PureHome,1007.84,1222.99,SUP009,Medium,0,True
+PR0213,Hair Care Product 213,Personal Care,Hair Care,Mitra,186.94,223.77,SUP017,Low,365,True
+PR0214,Skin Care Product 214,Personal Care,Skin Care,UrbanLeaf,1091.92,1498.91,SUP014,Low,730,True
+PR0215,Oral Care Product 215,Personal Care,Oral Care,Aarav,192.0,235.4,SUP047,Low,90,True
+PR0216,Bath & Body Product 216,Personal Care,Bath & Body,Aarav,1535.79,2122.11,SUP046,Low,730,True
+PR0217,Hair Care Product 217,Personal Care,Hair Care,DailyRoots,437.65,542.26,SUP025,Medium,30,True
+PR0218,Skin Care Product 218,Personal Care,Skin Care,Nova,581.17,753.54,SUP021,Medium,90,True
+PR0219,Oral Care Product 219,Personal Care,Oral Care,DailyRoots,112.01,134.29,SUP015,Medium,180,True
+PR0220,Bath & Body Product 220,Personal Care,Bath & Body,Mitra,1038.62,1446.39,SUP052,Medium,730,True
+PR0221,Hair Care Product 221,Personal Care,Hair Care,Nexa,447.59,597.94,SUP015,Medium,730,True
+PR0222,Skin Care Product 222,Personal Care,Skin Care,Nova,593.09,687.53,SUP021,Low,90,True
+PR0223,Oral Care Product 223,Personal Care,Oral Care,Aarav,1515.26,2003.31,SUP042,Medium,0,True
+PR0224,Bath & Body Product 224,Personal Care,Bath & Body,PureHome,1374.19,1692.7,SUP005,High,365,True
+PR0225,Hair Care Product 225,Personal Care,Hair Care,DailyRoots,1442.18,1690.15,SUP039,Medium,180,True
+PR0226,Skin Care Product 226,Personal Care,Skin Care,FreshKart,84.1,113.43,SUP056,Medium,90,True
+PR0227,Oral Care Product 227,Personal Care,Oral Care,DailyRoots,1179.07,1463.11,SUP029,Medium,90,True
+PR0228,Bath & Body Product 228,Personal Care,Bath & Body,Zenvia,320.74,368.8,SUP018,Medium,365,True
+PR0229,Hair Care Product 229,Personal Care,Hair Care,Nexa,1249.92,1767.99,SUP056,Low,30,True
+PR0230,Skin Care Product 230,Personal Care,Skin Care,ValuePlus,1420.72,1682.58,SUP028,Medium,0,True
+PR0231,Oral Care Product 231,Personal Care,Oral Care,Nova,969.62,1356.18,SUP055,Low,730,True
+PR0232,Bath & Body Product 232,Personal Care,Bath & Body,UrbanLeaf,1089.75,1509.32,SUP043,High,0,True
+PR0233,Hair Care Product 233,Personal Care,Hair Care,Zenvia,1544.21,1740.23,SUP024,Low,90,True
+PR0234,Skin Care Product 234,Personal Care,Skin Care,ValuePlus,1300.56,1555.87,SUP008,Low,365,True
+PR0235,Oral Care Product 235,Personal Care,Oral Care,FreshKart,514.37,684.54,SUP043,Low,730,True
+PR0236,Bath & Body Product 236,Personal Care,Bath & Body,Nova,140.51,175.9,SUP042,Low,90,True
+PR0237,Hair Care Product 237,Personal Care,Hair Care,FreshKart,398.51,562.22,SUP009,High,0,True
+PR0238,Skin Care Product 238,Personal Care,Skin Care,Aarav,158.81,178.0,SUP032,Medium,180,True
+PR0239,Oral Care Product 239,Personal Care,Oral Care,PureHome,1603.22,2056.53,SUP047,High,0,True
+PR0240,Bath & Body Product 240,Personal Care,Bath & Body,Aarav,466.63,607.08,SUP053,Medium,90,True
+PR0241,Hair Care Product 241,Personal Care,Hair Care,PureHome,980.57,1112.57,SUP036,Low,0,True
+PR0242,Skin Care Product 242,Personal Care,Skin Care,Mitra,1318.16,1526.87,SUP046,Medium,0,True
+PR0243,Oral Care Product 243,Personal Care,Oral Care,Nexa,1543.5,1930.65,SUP025,Low,30,True
+PR0244,Bath & Body Product 244,Personal Care,Bath & Body,Nova,59.41,78.81,SUP005,Low,0,True
+PR0245,Hair Care Product 245,Personal Care,Hair Care,Nova,738.71,948.47,SUP050,Medium,180,True
+PR0246,Skin Care Product 246,Personal Care,Skin Care,DailyRoots,46.56,52.18,SUP009,Low,0,True
+PR0247,Oral Care Product 247,Personal Care,Oral Care,FreshKart,270.5,348.12,SUP051,High,0,True
+PR0248,Bath & Body Product 248,Personal Care,Bath & Body,Nexa,1349.46,1518.61,SUP056,Low,0,True
+PR0249,Hair Care Product 249,Personal Care,Hair Care,FreshKart,793.81,932.77,SUP044,High,0,True
+PR0250,Skin Care Product 250,Personal Care,Skin Care,ValuePlus,136.45,161.07,SUP026,High,0,True
+PR0251,Home Care Product 251,Home & Kitchen,Home Care,Aarav,204.9,268.47,SUP035,Low,365,True
+PR0252,Storage Product 252,Home & Kitchen,Storage,Nexa,1716.47,1953.88,SUP016,Medium,0,True
+PR0253,Cleaning Product 253,Home & Kitchen,Cleaning,DailyRoots,1662.94,2114.86,SUP030,High,0,True
+PR0254,Kitchenware Product 254,Home & Kitchen,Kitchenware,FreshKart,408.86,491.38,SUP014,Low,0,True
+PR0255,Home Care Product 255,Home & Kitchen,Home Care,ValuePlus,1573.46,2021.67,SUP010,Low,730,True
+PR0256,Storage Product 256,Home & Kitchen,Storage,ValuePlus,446.98,540.1,SUP011,Low,365,True
+PR0257,Cleaning Product 257,Home & Kitchen,Cleaning,Zenvia,181.67,215.04,SUP039,Medium,730,True
+PR0258,Kitchenware Product 258,Home & Kitchen,Kitchenware,Mitra,386.51,514.11,SUP019,Medium,365,True
+PR0259,Home Care Product 259,Home & Kitchen,Home Care,UrbanLeaf,755.76,880.36,SUP006,Medium,0,True
+PR0260,Storage Product 260,Home & Kitchen,Storage,DailyRoots,1214.62,1623.08,SUP018,Medium,180,True
+PR0261,Cleaning Product 261,Home & Kitchen,Cleaning,DailyRoots,1524.1,1746.38,SUP047,Low,90,True
+PR0262,Kitchenware Product 262,Home & Kitchen,Kitchenware,Nexa,1365.59,1648.8,SUP040,Medium,365,True
+PR0263,Home Care Product 263,Home & Kitchen,Home Care,Nexa,1246.01,1433.78,SUP009,High,365,True
+PR0264,Storage Product 264,Home & Kitchen,Storage,DailyRoots,1599.59,1830.31,SUP031,Medium,730,True
+PR0265,Cleaning Product 265,Home & Kitchen,Cleaning,Zenvia,1022.57,1385.18,SUP015,Low,0,True
+PR0266,Kitchenware Product 266,Home & Kitchen,Kitchenware,Mitra,108.84,123.3,SUP026,High,0,True
+PR0267,Home Care Product 267,Home & Kitchen,Home Care,ValuePlus,1401.64,1626.75,SUP012,Low,0,True
+PR0268,Storage Product 268,Home & Kitchen,Storage,FreshKart,972.66,1288.89,SUP007,Low,180,True
+PR0269,Cleaning Product 269,Home & Kitchen,Cleaning,ValuePlus,610.39,715.63,SUP033,High,730,True
+PR0270,Kitchenware Product 270,Home & Kitchen,Kitchenware,Mitra,1466.44,1817.78,SUP052,Low,365,True
+PR0271,Home Care Product 271,Home & Kitchen,Home Care,Mitra,1124.0,1309.17,SUP036,Low,0,True
+PR0272,Storage Product 272,Home & Kitchen,Storage,ValuePlus,1788.36,2503.97,SUP042,Low,0,True
+PR0273,Cleaning Product 273,Home & Kitchen,Cleaning,PureHome,1104.43,1240.16,SUP035,Low,0,True
+PR0274,Kitchenware Product 274,Home & Kitchen,Kitchenware,UrbanLeaf,427.51,483.78,SUP029,Low,30,True
+PR0275,Home Care Product 275,Home & Kitchen,Home Care,Aarav,1035.44,1370.51,SUP017,Low,0,True
+PR0276,Storage Product 276,Home & Kitchen,Storage,PureHome,1151.05,1372.19,SUP040,Medium,730,True
+PR0277,Cleaning Product 277,Home & Kitchen,Cleaning,Aarav,1490.86,1964.51,SUP010,Low,0,True
+PR0278,Kitchenware Product 278,Home & Kitchen,Kitchenware,Aarav,1275.28,1440.47,SUP028,Low,0,True
+PR0279,Home Care Product 279,Home & Kitchen,Home Care,Nova,410.3,535.92,SUP054,Low,30,True
+PR0280,Storage Product 280,Home & Kitchen,Storage,DailyRoots,621.84,839.47,SUP029,Medium,90,True
+PR0281,Cleaning Product 281,Home & Kitchen,Cleaning,Aarav,883.34,1250.54,SUP028,Low,365,True
+PR0282,Kitchenware Product 282,Home & Kitchen,Kitchenware,FreshKart,1557.21,1983.99,SUP044,Low,365,True
+PR0283,Home Care Product 283,Home & Kitchen,Home Care,ValuePlus,942.24,1204.27,SUP056,Low,0,True
+PR0284,Storage Product 284,Home & Kitchen,Storage,PureHome,1772.84,2083.42,SUP050,Low,365,True
+PR0285,Cleaning Product 285,Home & Kitchen,Cleaning,Aarav,1315.99,1639.1,SUP044,High,0,True
+PR0286,Kitchenware Product 286,Home & Kitchen,Kitchenware,FreshKart,1206.86,1493.66,SUP008,High,365,True
+PR0287,Home Care Product 287,Home & Kitchen,Home Care,FreshKart,918.69,1124.49,SUP052,Low,0,True
+PR0288,Storage Product 288,Home & Kitchen,Storage,UrbanLeaf,1060.81,1490.46,SUP019,High,90,True
+PR0289,Cleaning Product 289,Home & Kitchen,Cleaning,PureHome,791.96,894.36,SUP051,Low,0,True
+PR0290,Kitchenware Product 290,Home & Kitchen,Kitchenware,Zenvia,1388.18,1850.51,SUP057,Low,180,True
+PR0291,Home Care Product 291,Home & Kitchen,Home Care,Nexa,1767.62,2389.48,SUP011,High,90,True
+PR0292,Storage Product 292,Home & Kitchen,Storage,ValuePlus,822.72,1159.65,SUP054,Medium,365,True
+PR0293,Cleaning Product 293,Home & Kitchen,Cleaning,Nexa,1284.72,1750.67,SUP022,Low,90,True
+PR0294,Kitchenware Product 294,Home & Kitchen,Kitchenware,FreshKart,1530.67,2001.41,SUP001,Low,730,True
+PR0295,Home Care Product 295,Home & Kitchen,Home Care,Nexa,100.35,134.81,SUP028,Low,365,True
+PR0296,Storage Product 296,Home & Kitchen,Storage,Nova,1679.09,1882.32,SUP031,Low,180,True
+PR0297,Cleaning Product 297,Home & Kitchen,Cleaning,FreshKart,342.26,482.26,SUP018,Medium,180,True
+PR0298,Kitchenware Product 298,Home & Kitchen,Kitchenware,Nexa,36.68,43.65,SUP049,Medium,365,True
+PR0299,Home Care Product 299,Home & Kitchen,Home Care,DailyRoots,1332.86,1689.6,SUP008,High,0,True
+PR0300,Storage Product 300,Home & Kitchen,Storage,Mitra,844.08,1141.74,SUP011,Low,90,True
+PR0301,Cleaning Product 301,Home & Kitchen,Cleaning,ValuePlus,1142.16,1362.66,SUP027,Low,0,True
+PR0302,Kitchenware Product 302,Home & Kitchen,Kitchenware,Nova,1624.69,2274.15,SUP042,Medium,30,True
+PR0303,Home Care Product 303,Home & Kitchen,Home Care,Mitra,1766.01,2395.86,SUP020,Medium,365,True
+PR0304,Storage Product 304,Home & Kitchen,Storage,UrbanLeaf,884.34,1148.67,SUP032,Low,0,True
+PR0305,Cleaning Product 305,Home & Kitchen,Cleaning,FreshKart,1450.93,1843.82,SUP001,Low,0,True
+PR0306,Kitchenware Product 306,Home & Kitchen,Kitchenware,Nova,1184.58,1639.3,SUP015,High,0,True
+PR0307,Home Care Product 307,Home & Kitchen,Home Care,DailyRoots,1151.38,1526.45,SUP043,Low,0,True
+PR0308,Storage Product 308,Home & Kitchen,Storage,DailyRoots,1710.99,2093.08,SUP013,Medium,0,True
+PR0309,Cleaning Product 309,Home & Kitchen,Cleaning,ValuePlus,1455.32,2001.73,SUP022,High,0,True
+PR0310,Kitchenware Product 310,Home & Kitchen,Kitchenware,Nova,1560.38,2043.79,SUP018,Low,730,True
+PR0311,Home Care Product 311,Home & Kitchen,Home Care,Nexa,29.11,34.83,SUP044,Medium,0,True
+PR0312,Storage Product 312,Home & Kitchen,Storage,Nexa,768.39,1024.26,SUP059,Low,180,True
+PR0313,Cleaning Product 313,Home & Kitchen,Cleaning,DailyRoots,1631.73,1867.13,SUP005,Low,730,True
+PR0314,Kitchenware Product 314,Home & Kitchen,Kitchenware,Nexa,752.72,925.44,SUP045,Low,365,True
+PR0315,Home Care Product 315,Home & Kitchen,Home Care,Zenvia,1675.09,2193.85,SUP013,Low,0,True
+PR0316,Storage Product 316,Home & Kitchen,Storage,Nexa,378.68,502.73,SUP049,Medium,0,True
+PR0317,Cleaning Product 317,Home & Kitchen,Cleaning,ValuePlus,365.35,515.38,SUP054,Medium,0,True
+PR0318,Kitchenware Product 318,Home & Kitchen,Kitchenware,Mitra,882.46,1239.44,SUP039,Medium,365,True
+PR0319,Home Care Product 319,Home & Kitchen,Home Care,Mitra,1062.74,1505.87,SUP010,Low,730,True
+PR0320,Storage Product 320,Home & Kitchen,Storage,Aarav,1580.39,2048.96,SUP060,Low,0,True
+PR0321,Cleaning Product 321,Home & Kitchen,Cleaning,Nova,59.56,74.94,SUP035,Medium,90,True
+PR0322,Kitchenware Product 322,Home & Kitchen,Kitchenware,Mitra,145.66,166.13,SUP016,Medium,730,True
+PR0323,Home Care Product 323,Home & Kitchen,Home Care,Aarav,1425.9,1794.82,SUP008,Medium,0,True
+PR0324,Storage Product 324,Home & Kitchen,Storage,ValuePlus,534.68,694.27,SUP045,Low,0,True
+PR0325,Cleaning Product 325,Home & Kitchen,Cleaning,Mitra,904.48,1269.99,SUP038,High,30,True
+PR0326,Kitchenware Product 326,Home & Kitchen,Kitchenware,Aarav,1796.63,2069.86,SUP007,Medium,0,True
+PR0327,Home Care Product 327,Home & Kitchen,Home Care,Aarav,835.68,1170.76,SUP050,Low,90,True
+PR0328,Storage Product 328,Home & Kitchen,Storage,ValuePlus,1434.0,1931.3,SUP004,Low,0,True
+PR0329,Cleaning Product 329,Home & Kitchen,Cleaning,ValuePlus,1046.11,1343.25,SUP044,Medium,0,True
+PR0330,Kitchenware Product 330,Home & Kitchen,Kitchenware,PureHome,1659.87,1876.48,SUP020,Medium,0,True
+PR0331,Home Care Product 331,Home & Kitchen,Home Care,UrbanLeaf,1573.92,1850.19,SUP035,Low,730,True
+PR0332,Storage Product 332,Home & Kitchen,Storage,FreshKart,1226.41,1673.45,SUP001,Low,0,True
+PR0333,Cleaning Product 333,Home & Kitchen,Cleaning,DailyRoots,202.31,250.58,SUP036,Medium,365,True
+PR0334,Kitchenware Product 334,Home & Kitchen,Kitchenware,Zenvia,85.44,109.73,SUP011,High,30,True
+PR0335,Home Care Product 335,Home & Kitchen,Home Care,Aarav,674.51,833.52,SUP006,Medium,0,True
+PR0336,Storage Product 336,Home & Kitchen,Storage,Nexa,756.72,951.94,SUP039,Medium,0,True
+PR0337,Cleaning Product 337,Home & Kitchen,Cleaning,ValuePlus,910.16,1051.94,SUP012,Low,0,True
+PR0338,Kitchenware Product 338,Home & Kitchen,Kitchenware,DailyRoots,1524.47,2073.6,SUP049,Medium,365,True
+PR0339,Home Care Product 339,Home & Kitchen,Home Care,DailyRoots,407.47,556.73,SUP038,Medium,0,True
+PR0340,Storage Product 340,Home & Kitchen,Storage,PureHome,675.39,777.01,SUP056,Medium,30,True
+PR0341,Cleaning Product 341,Home & Kitchen,Cleaning,Nova,90.46,121.49,SUP053,Low,365,True
+PR0342,Kitchenware Product 342,Home & Kitchen,Kitchenware,Aarav,1563.54,1877.56,SUP043,High,180,True
+PR0343,Home Care Product 343,Home & Kitchen,Home Care,Nexa,849.87,1142.21,SUP053,Medium,365,True
+PR0344,Storage Product 344,Home & Kitchen,Storage,Nexa,72.74,87.97,SUP005,Medium,180,True
+PR0345,Cleaning Product 345,Home & Kitchen,Cleaning,FreshKart,1187.83,1412.28,SUP033,High,0,True
+PR0346,Kitchenware Product 346,Home & Kitchen,Kitchenware,Nexa,1028.98,1286.74,SUP040,High,730,True
+PR0347,Home Care Product 347,Home & Kitchen,Home Care,Nexa,1308.36,1672.75,SUP054,Low,30,True
+PR0348,Storage Product 348,Home & Kitchen,Storage,Nexa,524.22,742.66,SUP044,Low,0,True
+PR0349,Cleaning Product 349,Home & Kitchen,Cleaning,Zenvia,1787.74,2450.42,SUP037,Low,0,True
+PR0350,Kitchenware Product 350,Home & Kitchen,Kitchenware,FreshKart,1250.4,1535.65,SUP032,High,0,True
+PR0351,Home Care Product 351,Home & Kitchen,Home Care,Nexa,1294.89,1723.94,SUP043,Low,0,True
+PR0352,Storage Product 352,Home & Kitchen,Storage,Mitra,1258.8,1580.38,SUP006,Low,180,True
+PR0353,Cleaning Product 353,Home & Kitchen,Cleaning,Nova,1749.33,2401.94,SUP011,Low,365,True
+PR0354,Kitchenware Product 354,Home & Kitchen,Kitchenware,Nexa,477.62,659.58,SUP051,Low,365,True
+PR0355,Home Care Product 355,Home & Kitchen,Home Care,Aarav,1659.42,1924.85,SUP046,High,30,True
+PR0356,Storage Product 356,Home & Kitchen,Storage,Nova,1045.61,1171.76,SUP004,Low,30,True
+PR0357,Cleaning Product 357,Home & Kitchen,Cleaning,Nova,447.04,592.91,SUP044,Medium,365,True
+PR0358,Kitchenware Product 358,Home & Kitchen,Kitchenware,PureHome,1797.1,2308.41,SUP051,Medium,730,True
+PR0359,Home Care Product 359,Home & Kitchen,Home Care,ValuePlus,254.97,290.3,SUP005,Low,0,True
+PR0360,Storage Product 360,Home & Kitchen,Storage,Nova,372.73,452.58,SUP016,Low,90,True
+PR0361,Cleaning Product 361,Home & Kitchen,Cleaning,Aarav,1306.75,1487.01,SUP038,High,0,True
+PR0362,Kitchenware Product 362,Home & Kitchen,Kitchenware,Nexa,74.95,99.11,SUP018,Medium,730,True
+PR0363,Home Care Product 363,Home & Kitchen,Home Care,Nova,1634.73,2038.92,SUP033,Low,90,True
+PR0364,Storage Product 364,Home & Kitchen,Storage,Aarav,1591.32,1858.95,SUP054,High,365,True
+PR0365,Cleaning Product 365,Home & Kitchen,Cleaning,Nova,675.26,784.88,SUP024,Low,90,True
+PR0366,Kitchenware Product 366,Home & Kitchen,Kitchenware,Mitra,1304.15,1534.35,SUP050,Medium,365,True
+PR0367,Home Care Product 367,Home & Kitchen,Home Care,DailyRoots,1401.25,1683.07,SUP049,Low,0,True
+PR0368,Storage Product 368,Home & Kitchen,Storage,DailyRoots,1299.11,1461.46,SUP035,Low,365,True
+PR0369,Cleaning Product 369,Home & Kitchen,Cleaning,Mitra,129.17,170.63,SUP017,Medium,365,True
+PR0370,Kitchenware Product 370,Home & Kitchen,Kitchenware,ValuePlus,1531.91,2134.01,SUP055,Low,180,True
+PR0371,Home Care Product 371,Home & Kitchen,Home Care,Aarav,1619.16,1972.13,SUP050,Low,365,True
+PR0372,Storage Product 372,Home & Kitchen,Storage,Aarav,1401.71,1588.72,SUP045,Low,365,True
+PR0373,Cleaning Product 373,Home & Kitchen,Cleaning,ValuePlus,578.16,746.63,SUP057,Medium,0,True
+PR0374,Kitchenware Product 374,Home & Kitchen,Kitchenware,Mitra,1194.61,1427.05,SUP052,Medium,180,True
+PR0375,Home Care Product 375,Home & Kitchen,Home Care,Aarav,1753.27,2174.5,SUP017,Medium,365,True
+PR0376,Accessories Product 376,Electronics,Accessories,PureHome,205.63,288.2,SUP038,Low,180,True
+PR0377,Small Appliances Product 377,Electronics,Small Appliances,Zenvia,186.8,253.58,SUP051,Low,730,True
+PR0378,Mobile Product 378,Electronics,Mobile,Mitra,531.47,634.84,SUP001,Medium,730,True
+PR0379,Accessories Product 379,Electronics,Accessories,Nova,1651.5,2300.4,SUP035,Low,0,True
+PR0380,Small Appliances Product 380,Electronics,Small Appliances,ValuePlus,1303.47,1472.27,SUP049,Low,0,True
+PR0381,Mobile Product 381,Electronics,Mobile,Nova,1429.55,1677.31,SUP059,Low,0,True
+PR0382,Accessories Product 382,Electronics,Accessories,ValuePlus,913.52,1270.01,SUP011,Low,0,True
+PR0383,Small Appliances Product 383,Electronics,Small Appliances,Mitra,864.29,1212.59,SUP054,Low,0,True
+PR0384,Mobile Product 384,Electronics,Mobile,UrbanLeaf,894.89,1012.49,SUP034,Medium,365,True
+PR0385,Accessories Product 385,Electronics,Accessories,Nexa,1586.64,1815.02,SUP045,Low,0,True
+PR0386,Small Appliances Product 386,Electronics,Small Appliances,UrbanLeaf,1399.26,1676.7,SUP057,Low,0,True
+PR0387,Mobile Product 387,Electronics,Mobile,FreshKart,1345.04,1784.31,SUP026,Low,180,True
+PR0388,Accessories Product 388,Electronics,Accessories,ValuePlus,1267.37,1648.11,SUP035,Medium,30,True
+PR0389,Small Appliances Product 389,Electronics,Small Appliances,Nexa,137.7,156.07,SUP001,Medium,365,True
+PR0390,Mobile Product 390,Electronics,Mobile,DailyRoots,332.04,455.99,SUP044,Low,365,True
+PR0391,Accessories Product 391,Electronics,Accessories,Nova,703.44,935.0,SUP035,High,0,True
+PR0392,Small Appliances Product 392,Electronics,Small Appliances,Nova,768.96,886.81,SUP036,Low,0,True
+PR0393,Mobile Product 393,Electronics,Mobile,PureHome,1561.28,1947.41,SUP026,Medium,0,True
+PR0394,Accessories Product 394,Electronics,Accessories,Nexa,320.24,410.68,SUP037,Low,0,True
+PR0395,Small Appliances Product 395,Electronics,Small Appliances,Mitra,583.82,790.16,SUP017,Low,365,True
+PR0396,Mobile Product 396,Electronics,Mobile,Nova,1574.08,2093.14,SUP060,Low,0,True
+PR0397,Accessories Product 397,Electronics,Accessories,Nexa,594.36,738.15,SUP055,Low,0,True
+PR0398,Small Appliances Product 398,Electronics,Small Appliances,PureHome,1560.2,2125.71,SUP058,Medium,365,True
+PR0399,Mobile Product 399,Electronics,Mobile,Nexa,607.56,699.91,SUP001,Medium,0,True
+PR0400,Accessories Product 400,Electronics,Accessories,Aarav,993.56,1166.06,SUP018,Low,0,True
+PR0401,Small Appliances Product 401,Electronics,Small Appliances,Nexa,481.87,544.05,SUP032,Medium,0,True
+PR0402,Mobile Product 402,Electronics,Mobile,Zenvia,1623.97,1913.5,SUP045,Low,730,True
+PR0403,Accessories Product 403,Electronics,Accessories,Zenvia,302.21,398.07,SUP060,Low,0,True
+PR0404,Small Appliances Product 404,Electronics,Small Appliances,Nexa,1298.8,1527.23,SUP058,High,365,True
+PR0405,Mobile Product 405,Electronics,Mobile,DailyRoots,1202.15,1596.13,SUP031,Medium,0,True
+PR0406,Accessories Product 406,Electronics,Accessories,Nexa,494.88,614.88,SUP025,Low,0,True
+PR0407,Small Appliances Product 407,Electronics,Small Appliances,ValuePlus,858.92,1038.3,SUP021,Medium,730,True
+PR0408,Mobile Product 408,Electronics,Mobile,Nova,1166.17,1504.23,SUP055,Medium,90,True
+PR0409,Accessories Product 409,Electronics,Accessories,Zenvia,844.0,1015.22,SUP019,Medium,0,True
+PR0410,Small Appliances Product 410,Electronics,Small Appliances,FreshKart,1696.64,2132.81,SUP050,Low,730,True
+PR0411,Mobile Product 411,Electronics,Mobile,Aarav,617.48,781.53,SUP019,Low,0,True
+PR0412,Accessories Product 412,Electronics,Accessories,FreshKart,115.16,146.18,SUP033,High,0,True
+PR0413,Small Appliances Product 413,Electronics,Small Appliances,Aarav,669.64,931.44,SUP021,Medium,365,True
+PR0414,Mobile Product 414,Electronics,Mobile,Nexa,194.26,248.01,SUP003,Medium,0,True
+PR0415,Accessories Product 415,Electronics,Accessories,UrbanLeaf,1255.28,1533.37,SUP060,Low,0,True
+PR0416,Small Appliances Product 416,Electronics,Small Appliances,Nova,227.63,320.55,SUP014,Low,90,True
+PR0417,Mobile Product 417,Electronics,Mobile,Nexa,1453.06,1740.0,SUP055,Low,90,True
+PR0418,Accessories Product 418,Electronics,Accessories,Nexa,901.86,1105.43,SUP057,Low,365,True
+PR0419,Small Appliances Product 419,Electronics,Small Appliances,Nova,1256.96,1483.79,SUP054,Medium,180,True
+PR0420,Mobile Product 420,Electronics,Mobile,PureHome,1060.06,1327.61,SUP031,Medium,365,True
+PR0421,Accessories Product 421,Electronics,Accessories,Aarav,1000.98,1205.61,SUP030,Medium,180,True
+PR0422,Small Appliances Product 422,Electronics,Small Appliances,UrbanLeaf,1478.76,2059.18,SUP050,Low,180,True
+PR0423,Mobile Product 423,Electronics,Mobile,DailyRoots,1431.7,1920.82,SUP052,Medium,365,True
+PR0424,Accessories Product 424,Electronics,Accessories,UrbanLeaf,144.23,166.59,SUP003,Medium,730,True
+PR0425,Small Appliances Product 425,Electronics,Small Appliances,Aarav,1427.11,1634.59,SUP021,Low,365,True
+PR0426,Mobile Product 426,Electronics,Mobile,PureHome,583.21,775.04,SUP053,Low,365,True
+PR0427,Accessories Product 427,Electronics,Accessories,Nexa,987.32,1400.77,SUP042,Low,365,True
+PR0428,Small Appliances Product 428,Electronics,Small Appliances,PureHome,554.61,640.06,SUP022,Medium,0,True
+PR0429,Mobile Product 429,Electronics,Mobile,PureHome,979.79,1311.12,SUP049,High,730,True
+PR0430,Accessories Product 430,Electronics,Accessories,Nova,1642.33,2264.87,SUP018,Medium,0,True
+PR0431,Small Appliances Product 431,Electronics,Small Appliances,Zenvia,770.98,897.14,SUP058,Low,90,True
+PR0432,Mobile Product 432,Electronics,Mobile,Nova,1214.38,1402.43,SUP042,Low,0,True
+PR0433,Accessories Product 433,Electronics,Accessories,Aarav,403.09,539.32,SUP048,Low,180,True
+PR0434,Small Appliances Product 434,Electronics,Small Appliances,ValuePlus,1321.08,1530.07,SUP044,High,180,True
+PR0435,Mobile Product 435,Electronics,Mobile,Mitra,1785.97,2482.81,SUP050,Low,0,True
+PR0436,Accessories Product 436,Electronics,Accessories,FreshKart,1661.22,2141.69,SUP019,Low,365,True
+PR0437,Small Appliances Product 437,Electronics,Small Appliances,DailyRoots,1335.29,1650.29,SUP025,Low,90,True
+PR0438,Mobile Product 438,Electronics,Mobile,PureHome,323.22,455.0,SUP031,Low,0,True
+PR0439,Accessories Product 439,Electronics,Accessories,UrbanLeaf,308.32,422.08,SUP002,Medium,0,True
+PR0440,Small Appliances Product 440,Electronics,Small Appliances,Aarav,1145.96,1496.13,SUP010,Low,365,True
+PR0441,Mobile Product 441,Electronics,Mobile,Zenvia,922.96,1228.4,SUP001,Low,0,True
+PR0442,Accessories Product 442,Electronics,Accessories,PureHome,1229.36,1527.61,SUP055,Low,365,True
+PR0443,Small Appliances Product 443,Electronics,Small Appliances,DailyRoots,1027.75,1206.43,SUP013,Medium,730,True
+PR0444,Mobile Product 444,Electronics,Mobile,Nova,449.46,544.38,SUP047,Medium,30,True
+PR0445,Accessories Product 445,Electronics,Accessories,PureHome,223.1,273.84,SUP049,Low,730,True
+PR0446,Small Appliances Product 446,Electronics,Small Appliances,FreshKart,954.2,1144.16,SUP036,Low,0,True
+PR0447,Mobile Product 447,Electronics,Mobile,PureHome,1148.02,1289.13,SUP020,Medium,90,True
+PR0448,Accessories Product 448,Electronics,Accessories,Nexa,796.22,968.53,SUP033,Low,90,True
+PR0449,Small Appliances Product 449,Electronics,Small Appliances,UrbanLeaf,322.23,456.21,SUP001,Low,365,True
+PR0450,Mobile Product 450,Electronics,Mobile,Nexa,483.64,667.88,SUP016,Medium,730,True
+PR0451,Accessories Product 451,Electronics,Accessories,ValuePlus,1219.17,1427.42,SUP057,Low,0,True
+PR0452,Small Appliances Product 452,Electronics,Small Appliances,DailyRoots,686.53,862.66,SUP031,High,730,True
+PR0453,Mobile Product 453,Electronics,Mobile,PureHome,1092.65,1507.64,SUP014,Low,90,True
+PR0454,Accessories Product 454,Electronics,Accessories,UrbanLeaf,138.56,196.32,SUP029,Low,730,True
+PR0455,Small Appliances Product 455,Electronics,Small Appliances,DailyRoots,517.52,705.88,SUP004,Low,180,True
+PR0456,Mobile Product 456,Electronics,Mobile,Zenvia,1106.01,1480.78,SUP001,Low,0,True
+PR0457,Accessories Product 457,Electronics,Accessories,PureHome,901.86,1105.85,SUP002,High,180,True
+PR0458,Small Appliances Product 458,Electronics,Small Appliances,Mitra,517.4,614.34,SUP020,Medium,365,True
+PR0459,Mobile Product 459,Electronics,Mobile,Mitra,1444.44,1745.29,SUP017,Low,365,True
+PR0460,Accessories Product 460,Electronics,Accessories,Nexa,136.81,185.46,SUP001,Low,730,True
+PR0461,Small Appliances Product 461,Electronics,Small Appliances,ValuePlus,1331.77,1831.05,SUP028,Low,30,True
+PR0462,Mobile Product 462,Electronics,Mobile,Mitra,316.24,378.94,SUP050,Low,0,True
+PR0463,Accessories Product 463,Electronics,Accessories,UrbanLeaf,1661.49,2207.27,SUP044,Medium,0,True
+PR0464,Small Appliances Product 464,Electronics,Small Appliances,Nexa,93.9,124.2,SUP030,Low,0,True
+PR0465,Mobile Product 465,Electronics,Mobile,DailyRoots,194.93,269.16,SUP010,Low,365,True
+PR0466,Accessories Product 466,Electronics,Accessories,Nova,644.91,746.03,SUP017,Low,365,True
+PR0467,Small Appliances Product 467,Electronics,Small Appliances,FreshKart,620.67,816.0,SUP049,Low,730,True
+PR0468,Mobile Product 468,Electronics,Mobile,Nexa,1420.74,1650.39,SUP019,Medium,730,True
+PR0469,Accessories Product 469,Electronics,Accessories,UrbanLeaf,1785.87,2371.44,SUP037,Low,0,True
+PR0470,Small Appliances Product 470,Electronics,Small Appliances,ValuePlus,1325.13,1630.1,SUP003,Low,0,True
+PR0471,Mobile Product 471,Electronics,Mobile,Nova,853.83,1067.12,SUP019,Low,365,True
+PR0472,Accessories Product 472,Electronics,Accessories,Zenvia,1557.62,1948.86,SUP008,High,0,True
+PR0473,Small Appliances Product 473,Electronics,Small Appliances,ValuePlus,1401.87,1791.81,SUP029,Low,90,True
+PR0474,Mobile Product 474,Electronics,Mobile,Nova,507.97,605.0,SUP035,Medium,730,True
+PR0475,Accessories Product 475,Electronics,Accessories,UrbanLeaf,524.17,664.24,SUP033,Low,730,True
+PR0476,Small Appliances Product 476,Electronics,Small Appliances,UrbanLeaf,1226.17,1673.19,SUP012,Low,180,True
+PR0477,Mobile Product 477,Electronics,Mobile,Zenvia,1295.03,1726.9,SUP046,Medium,0,True
+PR0478,Accessories Product 478,Electronics,Accessories,DailyRoots,489.0,607.81,SUP037,Low,30,True
+PR0479,Small Appliances Product 479,Electronics,Small Appliances,UrbanLeaf,1288.88,1671.56,SUP054,High,30,True
+PR0480,Mobile Product 480,Electronics,Mobile,Nexa,806.73,1067.08,SUP008,Low,0,True
+PR0481,Accessories Product 481,Electronics,Accessories,PureHome,300.92,403.28,SUP019,Low,0,True
+PR0482,Small Appliances Product 482,Electronics,Small Appliances,Mitra,701.64,814.66,SUP034,Medium,730,True
+PR0483,Mobile Product 483,Electronics,Mobile,PureHome,141.98,188.81,SUP060,Low,365,True
+PR0484,Accessories Product 484,Electronics,Accessories,UrbanLeaf,784.08,1060.26,SUP048,High,730,True
+PR0485,Small Appliances Product 485,Electronics,Small Appliances,Zenvia,764.07,1075.37,SUP010,High,0,True
+PR0486,Mobile Product 486,Electronics,Mobile,DailyRoots,1199.86,1594.6,SUP012,Low,365,True
+PR0487,Accessories Product 487,Electronics,Accessories,Mitra,1369.38,1726.87,SUP054,Low,0,True
+PR0488,Small Appliances Product 488,Electronics,Small Appliances,FreshKart,758.87,921.77,SUP024,High,0,True
+PR0489,Mobile Product 489,Electronics,Mobile,ValuePlus,1480.45,1876.87,SUP006,Low,180,True
+PR0490,Accessories Product 490,Electronics,Accessories,UrbanLeaf,1222.79,1573.13,SUP045,Low,30,True
+PR0491,Small Appliances Product 491,Electronics,Small Appliances,ValuePlus,762.59,966.65,SUP001,Low,90,True
+PR0492,Mobile Product 492,Electronics,Mobile,FreshKart,147.86,184.52,SUP059,High,0,True
+PR0493,Accessories Product 493,Electronics,Accessories,Nova,659.52,864.55,SUP044,Low,0,True
+PR0494,Small Appliances Product 494,Electronics,Small Appliances,Zenvia,314.51,382.23,SUP033,Medium,90,True
+PR0495,Mobile Product 495,Electronics,Mobile,PureHome,826.82,996.79,SUP007,Low,0,True
+PR0496,Accessories Product 496,Electronics,Accessories,Zenvia,680.91,915.62,SUP038,Medium,0,True
+PR0497,Small Appliances Product 497,Electronics,Small Appliances,UrbanLeaf,1396.68,1676.19,SUP025,Low,0,True
+PR0498,Mobile Product 498,Electronics,Mobile,DailyRoots,1201.31,1490.53,SUP024,High,90,True
+PR0499,Accessories Product 499,Electronics,Accessories,Nova,85.63,116.52,SUP056,Low,0,True
+PR0500,Small Appliances Product 500,Electronics,Small Appliances,Nexa,1294.32,1748.99,SUP038,Low,365,True

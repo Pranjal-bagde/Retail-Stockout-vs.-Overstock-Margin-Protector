@@ -1,0 +1,31 @@
+Site ID,Site Name,City,State,Region,Store Format,Store Size Sq Ft,Opening Date,Status
+ST001,Rank Retail Mumbai 01,Mumbai,Maharashtra,West,Hypermarket,27754,2023-11-18,Active
+ST002,Rank Retail Pune 02,Pune,Maharashtra,West,Supermarket,18885,2023-02-21,Active
+ST003,Rank Retail Nagpur 03,Nagpur,Maharashtra,West,Express,13750,2024-02-28,Active
+ST004,Rank Retail Ahmedabad 04,Ahmedabad,Gujarat,West,Hypermarket,16510,2024-10-31,Active
+ST005,Rank Retail Surat 05,Surat,Gujarat,West,Supermarket,7371,2018-10-15,Active
+ST006,Rank Retail Jaipur 06,Jaipur,Rajasthan,North,Express,15125,2022-02-15,Active
+ST007,Rank Retail Delhi 07,Delhi,Delhi,North,Hypermarket,9805,2022-09-18,Active
+ST008,Rank Retail Gurugram 08,Gurugram,Haryana,North,Supermarket,26793,2021-12-16,Active
+ST009,Rank Retail Lucknow 09,Lucknow,Uttar Pradesh,North,Express,13291,2022-06-19,Active
+ST010,Rank Retail Chandigarh 10,Chandigarh,Chandigarh,North,Hypermarket,13577,2020-12-15,Active
+ST011,Rank Retail Bengaluru 11,Bengaluru,Karnataka,South,Supermarket,24330,2024-04-14,Active
+ST012,Rank Retail Mysuru 12,Mysuru,Karnataka,South,Express,10419,2020-12-10,Active
+ST013,Rank Retail Chennai 13,Chennai,Tamil Nadu,South,Hypermarket,12985,2019-10-15,Active
+ST014,Rank Retail Coimbatore 14,Coimbatore,Tamil Nadu,South,Supermarket,9796,2022-08-06,Active
+ST015,Rank Retail Hyderabad 15,Hyderabad,Telangana,South,Express,5366,2020-05-11,Active
+ST016,Rank Retail Kochi 16,Kochi,Kerala,South,Hypermarket,18690,2021-03-15,Active
+ST017,Rank Retail Thiruvananthapuram 17,Thiruvananthapuram,Kerala,South,Supermarket,17940,2019-04-03,Active
+ST018,Rank Retail Vijayawada 18,Vijayawada,Andhra Pradesh,South,Express,21529,2021-03-30,Active
+ST019,Rank Retail Kolkata 19,Kolkata,West Bengal,East,Hypermarket,14801,2024-07-03,Active
+ST020,Rank Retail Bhubaneswar 20,Bhubaneswar,Odisha,East,Supermarket,12264,2020-08-16,Active
+ST021,Rank Retail Patna 21,Patna,Bihar,East,Express,15083,2023-04-07,Active
+ST022,Rank Retail Ranchi 22,Ranchi,Jharkhand,East,Hypermarket,19063,2019-09-23,Active
+ST023,Rank Retail Guwahati 23,Guwahati,Assam,Northeast,Supermarket,24632,2020-08-31,Active
+ST024,Rank Retail Siliguri 24,Siliguri,West Bengal,East,Express,5032,2021-12-09,Active
+ST025,Rank Retail Indore 25,Indore,Madhya Pradesh,Central,Hypermarket,10276,2019-04-10,Active
+ST026,Rank Retail Bhopal 26,Bhopal,Madhya Pradesh,Central,Supermarket,27073,2024-06-24,Active
+ST027,Rank Retail Raipur 27,Raipur,Chhattisgarh,Central,Express,27843,2024-01-21,Active
+ST028,Rank Retail Visakhapatnam 28,Visakhapatnam,Andhra Pradesh,South,Hypermarket,20292,2023-05-18,Active
+ST029,Rank Retail Nashik 29,Nashik,Maharashtra,West,Supermarket,7272,2018-03-02,Active
+ST030,Rank Retail Vadodara 30,Vadodara,Gujarat,West,Express,22396,2019-08-13,Active

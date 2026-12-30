@@ -1,0 +1,121 @@
+Promotion ID,Promotion Name,Start Date,End Date,Promotion Type,Discount Percent,Applicable Category,Region,Minimum Basket Value (INR),Campaign Status
+PM001,India Retail Campaign 001,2025-11-01,2025-11-19,Percentage Off,20.0,Personal Care,East,999,Completed
+PM002,India Retail Campaign 002,2025-07-05,2025-07-23,Percentage Off,5.0,Home & Kitchen,South,0,Completed
+PM003,India Retail Campaign 003,2025-02-08,2025-03-02,Bundle Offer,20.0,Grocery,Northeast,499,Completed
+PM004,India Retail Campaign 004,2025-01-18,2025-02-11,Percentage Off,10.0,Grocery,All,1999,Completed
+PM005,India Retail Campaign 005,2025-10-10,2025-10-19,Loyalty Offer,30.0,Electronics,Northeast,0,Completed
+PM006,India Retail Campaign 006,2025-02-19,2025-03-12,Percentage Off,25.0,Personal Care,North,0,Completed
+PM007,India Retail Campaign 007,2025-05-05,2025-05-23,Flat Discount,5.0,Electronics,Northeast,1499,Completed
+PM008,India Retail Campaign 008,2025-09-14,2025-09-21,Flat Discount,20.0,Apparel,Northeast,1499,Completed
+PM009,India Retail Campaign 009,2025-12-18,2025-12-31,Percentage Off,5.0,Personal Care,All,0,Completed
+PM010,India Retail Campaign 010,2025-12-05,2025-12-16,Bundle Offer,15.0,Grocery,All,0,Completed
+PM011,India Retail Campaign 011,2025-07-19,2025-07-26,Percentage Off,25.0,Home & Kitchen,North,1999,Completed
+PM012,India Retail Campaign 012,2025-10-09,2025-10-29,Loyalty Offer,25.0,Apparel,Northeast,999,Completed
+PM013,India Retail Campaign 013,2025-11-10,2025-11-17,Bundle Offer,25.0,Grocery,Central,999,Completed
+PM014,India Retail Campaign 014,2025-10-12,2025-10-23,Bundle Offer,20.0,Personal Care,South,1499,Completed
+PM015,India Retail Campaign 015,2025-01-04,2025-01-17,Bundle Offer,10.0,Apparel,South,1999,Completed
+PM016,India Retail Campaign 016,2025-12-04,2025-12-13,Loyalty Offer,25.0,Home & Kitchen,East,1999,Completed
+PM017,India Retail Campaign 017,2025-02-07,2025-03-03,Bundle Offer,30.0,Grocery,North,999,Completed
+PM018,India Retail Campaign 018,2025-03-16,2025-03-23,Bundle Offer,5.0,Grocery,East,1499,Completed
+PM019,India Retail Campaign 019,2025-06-18,2025-06-28,Loyalty Offer,20.0,Grocery,West,1999,Completed
+PM020,India Retail Campaign 020,2025-07-12,2025-08-05,Bundle Offer,25.0,Personal Care,All,0,Completed
+PM021,India Retail Campaign 021,2025-09-04,2025-09-18,Flat Discount,25.0,Home & Kitchen,West,0,Completed
+PM022,India Retail Campaign 022,2025-09-08,2025-09-26,Percentage Off,20.0,Personal Care,North,999,Completed
+PM023,India Retail Campaign 023,2025-08-05,2025-08-24,Bundle Offer,10.0,Personal Care,South,0,Completed
+PM024,India Retail Campaign 024,2025-04-17,2025-04-24,Bundle Offer,25.0,Electronics,Northeast,0,Completed
+PM025,India Retail Campaign 025,2025-05-06,2025-05-18,Flat Discount,10.0,Home & Kitchen,West,0,Completed
+PM026,India Retail Campaign 026,2025-03-04,2025-03-18,Flat Discount,15.0,Electronics,North,499,Completed
+PM027,India Retail Campaign 027,2025-05-03,2025-05-12,Loyalty Offer,20.0,Personal Care,North,1999,Completed
+PM028,India Retail Campaign 028,2025-03-02,2025-03-19,Flat Discount,10.0,Electronics,South,1999,Completed
+PM029,India Retail Campaign 029,2025-04-17,2025-04-24,Flat Discount,20.0,Home & Kitchen,Northeast,1999,Completed
+PM030,India Retail Campaign 030,2025-11-05,2025-11-28,Flat Discount,10.0,Personal Care,All,1499,Completed
+PM031,India Retail Campaign 031,2025-08-17,2025-08-24,Bundle Offer,5.0,Electronics,North,499,Completed
+PM032,India Retail Campaign 032,2025-08-09,2025-08-16,Percentage Off,10.0,Home & Kitchen,Central,999,Completed
+PM033,India Retail Campaign 033,2025-12-15,2025-12-27,Percentage Off,30.0,Electronics,Central,1499,Completed
+PM034,India Retail Campaign 034,2025-10-05,2025-10-12,Loyalty Offer,15.0,Electronics,All,0,Completed
+PM035,India Retail Campaign 035,2025-03-14,2025-03-29,Loyalty Offer,5.0,Apparel,West,0,Completed
+PM036,India Retail Campaign 036,2025-01-08,2025-01-31,Bundle Offer,15.0,Personal Care,North,1999,Completed
+PM037,India Retail Campaign 037,2025-04-03,2025-04-22,Bundle Offer,30.0,Personal Care,South,1499,Completed
+PM038,India Retail Campaign 038,2025-03-11,2025-03-26,Loyalty Offer,5.0,Electronics,Northeast,499,Completed
+PM039,India Retail Campaign 039,2025-06-15,2025-06-30,Bundle Offer,5.0,Electronics,West,1499,Completed
+PM040,India Retail Campaign 040,2025-05-11,2025-06-01,Bundle Offer,25.0,Electronics,West,1999,Completed
+PM041,India Retail Campaign 041,2025-07-01,2025-07-22,Loyalty Offer,25.0,Personal Care,East,1999,Completed
+PM042,India Retail Campaign 042,2025-10-04,2025-10-15,Bundle Offer,10.0,Apparel,South,1499,Completed
+PM043,India Retail Campaign 043,2025-02-14,2025-02-22,Bundle Offer,5.0,Personal Care,Central,1999,Completed
+PM044,India Retail Campaign 044,2025-02-14,2025-03-09,Flat Discount,20.0,Electronics,North,1999,Completed
+PM045,India Retail Campaign 045,2025-08-17,2025-08-30,Loyalty Offer,30.0,Personal Care,Central,499,Completed
+PM046,India Retail Campaign 046,2025-05-19,2025-05-26,Flat Discount,20.0,Apparel,All,1999,Completed
+PM047,India Retail Campaign 047,2025-08-18,2025-08-28,Flat Discount,30.0,Personal Care,South,999,Completed
+PM048,India Retail Campaign 048,2025-09-12,2025-10-05,Bundle Offer,10.0,Electronics,All,1499,Completed
+PM049,India Retail Campaign 049,2025-03-08,2025-03-15,Percentage Off,30.0,Apparel,East,1499,Completed
+PM050,India Retail Campaign 050,2025-02-01,2025-02-16,Percentage Off,10.0,Electronics,Northeast,1999,Completed
+PM051,India Retail Campaign 051,2025-07-11,2025-07-18,Flat Discount,10.0,Home & Kitchen,North,1499,Completed
+PM052,India Retail Campaign 052,2025-06-09,2025-07-01,Percentage Off,15.0,Personal Care,Northeast,0,Completed
+PM053,India Retail Campaign 053,2025-11-07,2025-11-28,Flat Discount,10.0,Electronics,All,1999,Completed
+PM054,India Retail Campaign 054,2025-05-15,2025-06-01,Flat Discount,20.0,Home & Kitchen,South,1999,Completed
+PM055,India Retail Campaign 055,2025-12-05,2025-12-15,Loyalty Offer,20.0,Grocery,East,499,Completed
+PM056,India Retail Campaign 056,2025-09-07,2025-09-14,Bundle Offer,10.0,Apparel,Central,0,Completed
+PM057,India Retail Campaign 057,2025-01-03,2025-01-23,Bundle Offer,15.0,Personal Care,North,499,Completed
+PM058,India Retail Campaign 058,2025-11-06,2025-11-19,Loyalty Offer,20.0,Home & Kitchen,Northeast,0,Completed
+PM059,India Retail Campaign 059,2025-10-06,2025-10-26,Loyalty Offer,15.0,Grocery,Northeast,499,Completed
+PM060,India Retail Campaign 060,2025-06-03,2025-06-15,Percentage Off,5.0,Electronics,All,0,Completed
+PM061,India Retail Campaign 061,2025-04-01,2025-04-16,Bundle Offer,30.0,Personal Care,South,0,Completed
+PM062,India Retail Campaign 062,2025-05-17,2025-06-01,Loyalty Offer,30.0,Home & Kitchen,West,1499,Completed
+PM063,India Retail Campaign 063,2025-03-05,2025-03-28,Percentage Off,5.0,Grocery,North,1999,Completed
+PM064,India Retail Campaign 064,2025-05-04,2025-05-13,Flat Discount,10.0,Grocery,South,499,Completed
+PM065,India Retail Campaign 065,2025-04-03,2025-04-27,Flat Discount,20.0,Home & Kitchen,Northeast,1999,Completed
+PM066,India Retail Campaign 066,2025-12-18,2025-12-31,Flat Discount,25.0,Apparel,West,999,Completed
+PM067,India Retail Campaign 067,2025-01-03,2025-01-18,Loyalty Offer,5.0,Personal Care,All,1499,Completed
+PM068,India Retail Campaign 068,2025-07-10,2025-07-23,Flat Discount,25.0,Apparel,West,999,Completed
+PM069,India Retail Campaign 069,2025-10-14,2025-10-23,Loyalty Offer,10.0,Apparel,North,1499,Completed
+PM070,India Retail Campaign 070,2025-11-09,2025-12-01,Percentage Off,30.0,Grocery,Central,1999,Completed
+PM071,India Retail Campaign 071,2025-11-12,2025-11-23,Loyalty Offer,20.0,Electronics,West,0,Completed
+PM072,India Retail Campaign 072,2025-12-05,2025-12-18,Percentage Off,15.0,Electronics,South,1999,Completed
+PM073,India Retail Campaign 073,2025-05-16,2025-06-05,Bundle Offer,10.0,Apparel,All,999,Completed
+PM074,India Retail Campaign 074,2025-05-05,2025-05-23,Percentage Off,20.0,Electronics,All,999,Completed
+PM075,India Retail Campaign 075,2025-02-03,2025-02-13,Bundle Offer,30.0,Home & Kitchen,All,1999,Completed
+PM076,India Retail Campaign 076,2025-06-03,2025-06-26,Flat Discount,10.0,Apparel,East,1499,Completed
+PM077,India Retail Campaign 077,2025-07-16,2025-08-05,Flat Discount,30.0,Apparel,East,1999,Completed
+PM078,India Retail Campaign 078,2025-05-15,2025-06-05,Loyalty Offer,5.0,Home & Kitchen,East,999,Completed
+PM079,India Retail Campaign 079,2025-09-13,2025-09-30,Percentage Off,5.0,Home & Kitchen,West,499,Completed
+PM080,India Retail Campaign 080,2025-09-09,2025-10-01,Loyalty Offer,10.0,Electronics,North,499,Completed
+PM081,India Retail Campaign 081,2025-09-14,2025-09-21,Loyalty Offer,10.0,Grocery,North,0,Completed
+PM082,India Retail Campaign 082,2025-02-13,2025-03-08,Loyalty Offer,25.0,Grocery,All,1999,Completed
+PM083,India Retail Campaign 083,2025-05-16,2025-05-24,Percentage Off,10.0,Personal Care,Northeast,999,Completed
+PM084,India Retail Campaign 084,2025-01-09,2025-01-18,Percentage Off,10.0,Personal Care,South,499,Completed
+PM085,India Retail Campaign 085,2025-07-08,2025-07-31,Loyalty Offer,20.0,Home & Kitchen,South,499,Completed
+PM086,India Retail Campaign 086,2025-12-12,2025-12-23,Loyalty Offer,10.0,Electronics,East,0,Completed
+PM087,India Retail Campaign 087,2025-03-17,2025-03-24,Percentage Off,20.0,Grocery,All,0,Completed
+PM088,India Retail Campaign 088,2025-01-04,2025-01-19,Flat Discount,15.0,Home & Kitchen,North,1499,Completed
+PM089,India Retail Campaign 089,2025-05-11,2025-05-20,Loyalty Offer,5.0,Electronics,South,1499,Completed
+PM090,India Retail Campaign 090,2025-01-15,2025-01-30,Percentage Off,15.0,Electronics,Central,499,Completed
+PM091,India Retail Campaign 091,2025-01-18,2025-02-03,Percentage Off,25.0,Electronics,East,999,Completed
+PM092,India Retail Campaign 092,2025-06-07,2025-06-23,Percentage Off,15.0,Home & Kitchen,Central,499,Completed
+PM093,India Retail Campaign 093,2025-09-15,2025-10-04,Flat Discount,30.0,Electronics,North,1999,Completed
+PM094,India Retail Campaign 094,2025-07-07,2025-07-26,Percentage Off,20.0,Grocery,Northeast,499,Completed
+PM095,India Retail Campaign 095,2025-12-09,2025-12-21,Percentage Off,5.0,Electronics,East,0,Completed
+PM096,India Retail Campaign 096,2025-10-04,2025-10-16,Bundle Offer,30.0,Electronics,South,499,Completed
+PM097,India Retail Campaign 097,2025-03-13,2025-04-04,Loyalty Offer,25.0,Home & Kitchen,All,0,Completed
+PM098,India Retail Campaign 098,2025-01-10,2025-02-03,Loyalty Offer,15.0,Personal Care,Central,0,Completed
+PM099,India Retail Campaign 099,2025-10-03,2025-10-21,Loyalty Offer,15.0,Home & Kitchen,East,1999,Completed
+PM100,India Retail Campaign 100,2025-08-13,2025-08-21,Loyalty Offer,10.0,Grocery,All,1499,Completed
+PM101,India Retail Campaign 101,2025-06-09,2025-06-19,Bundle Offer,10.0,Electronics,South,1499,Completed
+PM102,India Retail Campaign 102,2025-03-10,2025-03-21,Bundle Offer,5.0,Home & Kitchen,South,1499,Completed
+PM103,India Retail Campaign 103,2025-04-04,2025-04-19,Bundle Offer,5.0,Apparel,East,1499,Completed
+PM104,India Retail Campaign 104,2025-06-09,2025-07-02,Flat Discount,25.0,Home & Kitchen,North,1499,Completed
+PM105,India Retail Campaign 105,2025-08-03,2025-08-20,Loyalty Offer,10.0,Apparel,Central,999,Completed
+PM106,India Retail Campaign 106,2025-05-09,2025-05-29,Percentage Off,5.0,Personal Care,Central,0,Completed
+PM107,India Retail Campaign 107,2025-05-14,2025-05-28,Percentage Off,5.0,Personal Care,Central,0,Completed
+PM108,India Retail Campaign 108,2025-10-16,2025-10-27,Percentage Off,15.0,Home & Kitchen,East,999,Completed
+PM109,India Retail Campaign 109,2025-10-12,2025-11-04,Percentage Off,30.0,Apparel,Northeast,999,Completed
+PM110,India Retail Campaign 110,2025-10-12,2025-10-27,Loyalty Offer,30.0,Electronics,East,999,Completed
+PM111,India Retail Campaign 111,2025-05-04,2025-05-19,Percentage Off,5.0,Home & Kitchen,All,1499,Completed
+PM112,India Retail Campaign 112,2025-10-08,2025-10-31,Loyalty Offer,5.0,Home & Kitchen,All,0,Completed
+PM113,India Retail Campaign 113,2025-05-15,2025-06-08,Percentage Off,20.0,Apparel,Central,999,Completed
+PM114,India Retail Campaign 114,2025-09-08,2025-09-28,Bundle Offer,10.0,Apparel,North,1999,Completed
+PM115,India Retail Campaign 115,2025-07-13,2025-07-28,Loyalty Offer,5.0,Electronics,Northeast,1999,Completed
+PM116,India Retail Campaign 116,2025-11-09,2025-12-03,Percentage Off,30.0,Personal Care,All,0,Completed
+PM117,India Retail Campaign 117,2025-12-15,2025-12-26,Bundle Offer,25.0,Personal Care,Central,1499,Completed
+PM118,India Retail Campaign 118,2025-05-19,2025-06-12,Loyalty Offer,10.0,Apparel,East,1999,Completed
+PM119,India Retail Campaign 119,2025-06-01,2025-06-09,Percentage Off,5.0,Apparel,West,499,Completed
+PM120,India Retail Campaign 120,2025-11-02,2025-11-13,Percentage Off,5.0,Apparel,South,1999,Completed
